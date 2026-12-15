@@ -1,0 +1,4 @@
+# Isse terraform.tfvars naam se copy kar aur apni values daal. terraform.tfvars gitignored hai.
+vm_size        = "Standard_D2s_v4"
+admin_ip       = "1.2.3.4/32"
+ssh_public_key = "ssh-ed25519 AAAA... you@host"
